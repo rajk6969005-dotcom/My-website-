@@ -1,0 +1,112 @@
+<h2 class="section-title 
+<h2 class="section-title fade-in">Contact Us</h2>
+
+<div class="contact-content">
+    <div class="contact-info fade-in">
+        <div class="contact-item">
+            <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+            </div>
+            <div>
+                <h4>Call Us</h4>
+                <p><a href="tel:9835183494">+91 9835183494</a></p>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+            </div>
+            <div>
+                <h4>Email</h4>
+                <p><a href="mailto:rituraj22906@gmail.com">rituraj22906@gmail.com</a></p>
+            </div>
+        </div>
+
+        <div class="contact-item">
+            <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div>
+                <h4>Address</h4>
+                <p>Jharia, Dhanbad, Jharkhand, India</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="map-container fade-in">
+        <iframe 
+            src="https://www.google.com/maps?q=Jharia,Dhanbad,Jharkhand&output=embed"
+            loading="lazy">
+        </iframe>
+    </div>
+</div>
+</div>
+</section>
+
+<!-- Floating Buttons -->
+<div class="floating-buttons">
+    <a href="tel:9835183494" class="floating-btn call-btn">
+        <i class="fas fa-phone"></i>
+    </a>
+    <a href="https://wa.me/919835183494" class="floating-btn whatsapp-btn">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="footer-content">
+        <h3>Jharia Transport</h3>
+        <p>Reliable Transportation & Logistics Services Across Jharkhand</p>
+    </div>
+
+    <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <p>© 2026 Jharia Transport. All Rights Reserved.</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.querySelector('.mobile-menu');
+    const navMenu = document.querySelector('.nav-menu');
+
+    mobileMenuBtn.addEventListener('click', () => {
+        navMenu.style.display = navMenu.style.display === 'flex' ? 'none' : 'flex';
+        navMenu.style.flexDirection = 'column';
+        navMenu.style.background = '#1e40af';
+        navMenu.style.position = 'absolute';
+        navMenu.style.top = '70px';
+        navMenu.style.right = '20px';
+        navMenu.style.padding = '1rem';
+        navMenu.style.borderRadius = '10px';
+    });
+
+    // Fade-in animation on scroll
+    const faders = document.querySelectorAll('.fade-in');
+
+    const appearOptions = {
+        threshold: 0.2
+    };
+
+    const appearOnScroll = new IntersectionObserver(function(entries, observer) {
+        entries.forEach(entry => {
+            if (!entry.isIntersecting) return;
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+        });
+    }, appearOptions);
+
+    faders.forEach(fader => {
+        appearOnScroll.observe(fader);
+    });
+</script>
+
+</body>
+</html>
